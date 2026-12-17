@@ -4,8 +4,9 @@
   "civithelper-app": "v1.13.2",
   "crossposthelper-app": "v1.92.0",
   "imageworkflowhelper-app": "v0.5.1",
+  "kelda": "v0.5.0",
   "metadatahelper-app": "v1.3.0",
-  "parley-app": "v1.0.0",
-  "promptinghelper-app": "v5.0.11",
+  "parley-app": "v1.1.0",
+  "promptinghelper-app": "v5.0.12",
   "xhelper-app": "v0.7.0"
 }
